@@ -13,10 +13,11 @@ return [
     'app' => [
         'nama'       => 'RM Sari Bulan',
         'kota'       => 'Balikpapan',
-        'alamat'     => '[Alamat], Balikpapan',
-        'jam_buka'   => '[JAM BUKA]',
+        'alamat'     => 'Jl. Soekarno-Hatta, Batu Ampar, Balikpapan Utara, Balikpapan',
+        'jam_buka'   => '08.00 - 22.00',
         'wa'         => '6281234567890',   // nomor WhatsApp outlet (format 62...)
         'instagram'  => 'https://instagram.com/',
+        'maps_url'   => 'https://maps.app.goo.gl/e8R6qZ4qQWLvWXWRA',
         'maps_embed' => '',                // isi dengan URL src iframe Google Maps (embed)
         'tentang'    => 'RM Sari Bulan Balikpapan menyajikan masakan Padang dengan cita rasa khas. Ceritakan sejak kapan berdiri dan ciri khas masakan di sini.',
         'debug'      => false,

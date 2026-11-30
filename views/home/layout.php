@@ -28,14 +28,13 @@
 
 <footer class="footer">
   <div class="in">
-    <div><strong><?= e(app('nama')) ?></strong><br><span class="muted"><?= e(app('kota')) ?></span></div>
-    <div><strong>Halaman</strong>
-      <a href="<?= url('menu') ?>">Menu</a><a href="<?= url() ?>#lokasi">Lokasi</a><a href="<?= url() ?>#tentang">Tentang Kami</a>
+    <div class="footer-loc">
+      <strong><?= e(app('nama')) ?></strong>
+      <div class="muted footer-addr"><?= e(app('alamat')) ?></div>
     </div>
     <div><strong>Kontak</strong>
       <a href="<?= e(wa_link(app('wa'))) ?>" target="_blank" rel="noopener">WhatsApp</a>
       <a href="<?= e(app('instagram')) ?>" target="_blank" rel="noopener">Instagram</a>
-      <a href="<?= url('login') ?>">Login Admin</a>
     </div>
   </div>
 </footer>

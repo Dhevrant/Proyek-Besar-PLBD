@@ -103,15 +103,15 @@ INSERT INTO users (nama, email, telepon, password) VALUES
  'admin1234');
 
 -- Diisi dari urutan terbalik agar daftar (urut id terbaru) tampil sama seperti sketsa. Harga contoh, silakan ubah.
-INSERT INTO menu (nama_menu, kategori, harga, deskripsi, status) VALUES
-('Nasi Putih',    'Lauk',    5000,  'Nasi putih hangat.', 'tersedia'),
-('Es Teh',        'Minuman', 5000,  'Es teh manis segar.', 'habis'),
-('Daun Singkong', 'Sayur',   8000,  'Daun singkong rebus dengan bumbu gulai.', 'tersedia'),
-('Telur Balado',  'Lauk',    9000,  'Telur rebus dengan sambal balado.', 'tersedia'),
-('Sate Padang',   'Lauk',    25000, 'Sate daging dengan kuah kental khas Padang.', 'tersedia'),
-('Gulai Ikan',    'Lauk',    22000, 'Ikan dimasak dengan kuah gulai kuning.', 'tersedia'),
-('Ayam Pop',      'Lauk',    20000, 'Ayam rebus goreng sebentar dengan sambal.', 'tersedia'),
-('Rendang Daging','Lauk',    28000, 'Daging sapi dimasak lama dengan santan dan rempah.', 'tersedia');
+INSERT INTO menu (nama_menu, kategori, harga, deskripsi, gambar, status) VALUES
+('Nasi Putih',    'Lauk',    5000,  'Nasi putih hangat.', 'nasi-putih.jpg', 'tersedia'),
+('Es Teh',        'Minuman', 5000,  'Es teh manis segar.', 'es-teh.jpg', 'habis'),
+('Daun Singkong', 'Sayur',   8000,  'Daun singkong rebus dengan bumbu gulai.', 'daun-singkong.jpg', 'tersedia'),
+('Telur Balado',  'Lauk',    9000,  'Telur rebus dengan sambal balado.', 'telur-balado.jpg', 'tersedia'),
+('Sate Padang',   'Lauk',    25000, 'Sate daging dengan kuah kental khas Padang.', 'sate-padang.jpg', 'tersedia'),
+('Gulai Ikan',    'Lauk',    22000, 'Ikan dimasak dengan kuah gulai kuning.', 'gulai-ikan.jpg', 'tersedia'),
+('Ayam Pop',      'Lauk',    20000, 'Ayam rebus goreng sebentar dengan sambal.', 'ayam-pop.jpg', 'tersedia'),
+('Rendang Daging','Lauk',    28000, 'Daging sapi dimasak lama dengan santan dan rempah.', 'rendang-daging.jpg', 'tersedia');
 
 INSERT INTO faq_feedback (id_user, tipe, judul, isi) VALUES
 (1, 'faq', 'Bagaimana cara memesan?', 'Pilih menu, isi form pemesanan (tanpa daftar akun), lalu kirim. Admin akan menghubungi lewat WhatsApp.'),

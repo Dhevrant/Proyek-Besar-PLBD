@@ -112,6 +112,7 @@ $routes = [
     'faq'             => ['FaqFeedbackController', 'index',         'GET'],
     'feedback/store'  => ['FaqFeedbackController', 'kirim',         'POST'],
     // ---- Auth admin ----
+    'admin'           => ['AuthController',        'showLogin',     'GET'],
     'login'           => ['AuthController',        'showLogin',     'GET'],
     'login/proses'    => ['AuthController',        'login',         'POST'],
     'logout'          => ['AuthController',        'logout',        'POST'],
@@ -128,6 +129,13 @@ $routes = [
 ];
 
 $route = (string)($_GET['r'] ?? 'home');
+if ($route === 'admin') {
+    $reqPath = parse_url($_SERVER['REQUEST_URI'] ?? '', PHP_URL_PATH) ?: '';
+    if (str_ends_with($reqPath, '/admin/')) {
+        header('Location: ' . substr($reqPath, 0, -1));
+        exit;
+    }
+}
 
 try {
     if (!isset($routes[$route])) {
