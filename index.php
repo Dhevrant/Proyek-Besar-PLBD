@@ -115,6 +115,10 @@ $routes = [
     'admin'           => ['AuthController',        'showLogin',     'GET'],
     'login'           => ['AuthController',        'showLogin',     'GET'],
     'login/proses'    => ['AuthController',        'login',         'POST'],
+    'forgot'          => ['AuthController',        'showForgot',    'GET'],
+    'forgot/proses'   => ['AuthController',        'sendReset',     'POST'],
+    'reset'           => ['AuthController',        'showReset',     'GET'],
+    'reset/proses'    => ['AuthController',        'reset',         'POST'],
     'logout'          => ['AuthController',        'logout',        'POST'],
     // ---- Admin ----
     'admin/orders'        => ['OrderController',       'adminIndex',    'GET',  true],

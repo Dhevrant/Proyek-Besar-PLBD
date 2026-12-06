@@ -16,13 +16,15 @@ DROP TABLE IF EXISTS users;
 
 -- 1. USERS: hanya admin (pelanggan tidak punya akun)
 CREATE TABLE users (
-  id_user    INT UNSIGNED NOT NULL AUTO_INCREMENT,
-  nama       VARCHAR(100) NOT NULL,
-  email      VARCHAR(100) NOT NULL,
-  telepon    VARCHAR(20)  NOT NULL,
-  password   VARCHAR(255) NOT NULL,
-  role       ENUM('admin') NOT NULL DEFAULT 'admin',
-  created_at TIMESTAMP NOT NULL DEFAULT CURRENT_TIMESTAMP,
+  id_user       INT UNSIGNED NOT NULL AUTO_INCREMENT,
+  nama          VARCHAR(100) NOT NULL,
+  email         VARCHAR(100) NOT NULL,
+  telepon       VARCHAR(20)  NOT NULL,
+  password      VARCHAR(255) NOT NULL,
+  role          ENUM('admin') NOT NULL DEFAULT 'admin',
+  reset_token   VARCHAR(64)  NULL,
+  reset_expires DATETIME     NULL,
+  created_at    TIMESTAMP NOT NULL DEFAULT CURRENT_TIMESTAMP,
   PRIMARY KEY (id_user),
   UNIQUE KEY uq_users_email (email),
   UNIQUE KEY uq_users_telepon (telepon)
@@ -98,10 +100,10 @@ CREATE TABLE faq_feedback (
 ) ENGINE=InnoDB;
 
 -- ===================== DATA AWAL =====================
--- Login admin: admin@saribulan.com / admin123  (segera ganti setelah login pertama)
+-- Login admin: admin@saribulan.com / admin1234  (segera ganti setelah login pertama)
 INSERT INTO users (nama, email, telepon, password) VALUES
 ('Admin', 'admin@saribulan.com', '081234567890',
- 'admin1234');
+ '$2y$10$6gIPDTcu1cWFCFP5ftfCWOZy6dgwkrr32P2xC0TRVle2ifDlPPjTa');
 
 -- Diisi dari urutan terbalik agar daftar (urut id terbaru) tampil sama seperti sketsa. Harga contoh, silakan ubah.
 INSERT INTO menu (nama_menu, kategori, harga, deskripsi, gambar, status) VALUES
