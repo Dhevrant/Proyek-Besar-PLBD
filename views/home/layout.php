@@ -34,7 +34,6 @@
     </div>
     <div><strong>Kontak</strong>
       <a href="<?= e(wa_link(app('wa'))) ?>" target="_blank" rel="noopener">WhatsApp</a>
-      <a href="<?= e(app('instagram')) ?>" target="_blank" rel="noopener">Instagram</a>
     </div>
   </div>
 </footer>
